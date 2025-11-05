@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides weather information and system notifications. This server allows Claude (any other MCP client) to fetch current weather data for any city and send native system notifications (for MacOS only) with the weather information.
 
+<a href="https://glama.ai/mcp/servers/@shtansky-bikeleasing/weather-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@shtansky-bikeleasing/weather-mcp-server/badge" alt="Weather Server MCP server" />
+</a>
+
 ## Features
 
 - **Get Weather**: Fetch current weather conditions for any city worldwide
